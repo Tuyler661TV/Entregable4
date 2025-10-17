@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let calificacion=parseInt(prompt("Ingrese un numero: "))
+
+        if(calificacion>=0 && calificacion<=100){
+            if (calificacion>=90){
+                document.write("Aprobado con Honores")
+            }
+            else if (calificacion>=70 && calificacion<90){
+                document.write("Aprobado")
+            }
+            else{
+                document.write("Reprobado")
+            }
+        }
+        else{
+            document.write("ingrese un valor entre 0 y 100")
+        }
+        </script>
+</body>
+</html>
